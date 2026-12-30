@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "packageName": "com.naqaa.family",
+  "versionCode": 40,
+  "versionName": "2.2.0",
+  "apkUrl": "https://github.com/AhmedHashem500/abdo-releases/releases/download/v2.2.0/abdo-2.2.0.apk",
+  "sha256": "fa8ab2074455c84ea2bf7963b4ec56fbe7fd0af8aeb7f75d10b89503411fb708",
+  "sizeBytes": 171106712,
+  "minSdk": 24,
+  "notes": "العصاية السحرية بقت ترسم من غير نت، ولبس عبده بقى راكب عليه مظبوط",
+  "mandatory": false,
+  "publishedAt": "2026-12-30T03:10:03Z",
+  "notesAr": "العصاية السحرية بقت ترسم من غير نت، ولبس عبده بقى راكب عليه مظبوط",
+  "notesEn": "The magic wand now works without internet, and Abdo's clothes fit him properly"
+}
